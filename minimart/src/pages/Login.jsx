@@ -46,7 +46,7 @@ function Login() {
     return (
         <div className="login-container">
         <div className="login-card">
-            <h1>Login</h1>
+            <h1>Login Page</h1>
             <input type="email" name='email' onChange={handleChange} placeholder='Enter your email' />
             <br /><br />
             <input type="password" name='password' onChange={handleChange} placeholder='Enter your password' /> 
